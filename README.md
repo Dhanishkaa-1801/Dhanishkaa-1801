@@ -16,7 +16,7 @@
 
 - ⚡ Fun fact **i'm a fun person and talks confidently but when it comes to work, you cant find someone so dedicated as me :p**
 
-- 👨‍💻 All of my projects are available at **[https://www.linkedin.com/in/dhanishkaa/](https://www.linkedin.com/in/dhanishkaa/)**
+- 👨‍💻 All of my projects are available at (working on it!)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
