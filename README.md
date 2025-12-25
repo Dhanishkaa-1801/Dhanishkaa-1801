@@ -1,5 +1,3 @@
-## Hello! 👋
-
 # Hi 👋, I'm Dhanishkaa D
 
 ### Creative Designer and Active Learner 
