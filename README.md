@@ -8,8 +8,6 @@
 
 - 👯 I'm looking to collaborate on **Hackthons, Open source projects!**
 
-- 🤝 I'm looking for help with **learning on interview perspective**
-
 - 💬 Ask me about **designing :p**
 
 - 📫 How to reach me **Gmail : dhanishkaabiz@gmail.com**
