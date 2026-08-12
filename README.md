@@ -1,37 +1,26 @@
-<h1 align="center">Hi there, I'm Dhanishkaa D 👋</h1>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=180&section=header&text=Dhanishkaa%20D&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Enthusiast%20%C2%B7%20Software%20Developer%20%C2%B7%20Third-Year%20CSE&descAlignY=58&descSize=18" />
+<img src="https://readme-typing-svg.demolab.com/?lines=Generative+AI+%26+Agentic+Systems;Learning+by+Building%2C+Not+Just+Reading;Hackathon+Regular+%F0%9F%8F%86;Currently%3A+AI+Software+Intern&font=Fira+Code&center=true&width=480&height=40&color=6C63FF&vCenter=true&size=20&pause=1500" alt="tagline" />
+</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=6C63FF&height=3&section=header" width="100%" />
+### 👋 A bit about me
  
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=AI%2FML+Enthusiast;Building+with+Generative+%26+Agentic+AI;Third-Year+CSE+Student;Always+Learning+Something+New&font=Fira%20Code&center=true&width=440&height=45&color=6C63FF&vCenter=true&size=22" alt="Typing SVG" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/status-open%20to%20collab-6C63FF?style=flat" alt="status" />
-</p>
----
+I'm a Computer Science Engineering student with a strong pull toward **Generative AI**, **LLMs**, and **agentic AI systems** — the kind of tech that doesn't just answer questions but actually *does* things. Most of what I know, I picked up by building under pressure: a hackathon deadline, a broken pipeline at 2am, a model that refused to converge. I'd rather ship something imperfect and learn from it than wait until I feel "ready."
  
-### 🚀 About Me
+Outside of coursework, I read technical blogs and dig through open-source repos that strangers have built, mostly out of curiosity about how real production systems are put together. I'm an optimist by default and a fast learner — though I'll admit procrastination is a recurring opponent, one I've gotten better at managing by scheduling my work instead of trusting future-me to handle it.
  
-I'm a Computer Science Engineering student with a strong interest in Generative AI, LLMs, and agentic AI systems. I like understanding how things work well enough to actually build with them, rather than just reading about them.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=6C63FF&height=3&section=header" width="100%" />
+### 🧭 Right now
  
-```txt
-const dhanishkaa = {
-    role: "AI Software Intern @ AiGENThix",
-    focus: ["Generative AI", "Agentic AI", "LLMs"],
-    currentlyLearning: ["RAG pipelines", "Vector DBs", "LangChain"],
-    hackathons: "probably building something at 2am",
-    clubs: "Executive Member, Code Catalyst Club",
-    offDuty: ["reading tech blogs", "exploring open-source repos"],
-    traits: { learner: "fast", outlook: "optimistic", quirk: "recovering procrastinator" }
-};
-```
+| | |
+|---|---|
+| 💼 | **AI Software Intern** @ AiGENThix (Remote) — building a computer vision-based eye-detection system for real-time disease detection |
+| 🎓 | Executive Member, **Code Catalyst Club** @ Sri Ramakrishna Engineering College |
+| 🌱 | Deep-diving into **RAG pipelines, vector databases, and LangChain**-based agentic workflows |
+| 🏗️ | Building AI-powered products across health, agriculture, and dev-tooling spaces |
+| 📚 | Off-duty: reading technical blogs, exploring open-source projects, occasionally overcommitting to a new hackathon |
  
-- 🔭 Currently interning as an **AI Software Intern @ AiGENThix**
-- 🌱 Learning more about RAG pipelines, vector databases, and LangChain-based agentic workflows
-- 🏆 Active in the hackathon community — I enjoy the pressure of building something real in a short window of time
-- 🎓 Executive Member of the Code Catalyst Club at my college
-- 📚 In my free time, I read technical blogs and dig through open-source projects other developers have built
-- ⚡ Fast learner, generally optimistic, and I work best when I've scheduled my day rather than winging it
-- 📫 Reach me at: dhanishkaabiz@gmail.com
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=6C63FF&height=3&section=header" width="100%" />
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/Dhanishkaa-1801" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Dhanishkaa-1801" height="30" width="40" /></a>
