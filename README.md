@@ -3,22 +3,32 @@
 <img src="https://readme-typing-svg.demolab.com/?lines=Generative+AI+%26+Agentic+Systems;Learning+by+Building%2C+Not+Just+Reading;Hackathon+Regular+%F0%9F%8F%86;Currently%3A+AI+Software+Intern&font=Fira+Code&center=true&width=480&height=40&color=6C63FF&vCenter=true&size=20&pause=1500" alt="tagline" />
 </div>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=6C63FF&height=3&section=header" width="100%" />
-### 👋 A bit about me
+<h3>👋 A bit about me</h3>
  
-I'm a Computer Science Engineering student with a strong pull toward **Generative AI**, **LLMs**, and **agentic AI systems** — the kind of tech that doesn't just answer questions but actually *does* things. Most of what I know, I picked up by building under pressure: a hackathon deadline, a broken pipeline at 2am, a model that refused to converge. I'd rather ship something imperfect and learn from it than wait until I feel "ready."
+I'm a Computer Science Engineering student with a strong pull toward <b>Generative AI</b>, <b>LLMs</b>, and <b>agentic AI systems</b> — the kind of tech that doesn't just answer questions but actually <i>does</i> things. Most of what I know, I picked up by building under pressure: a hackathon deadline, a broken pipeline at 2am, a model that refused to converge. I'd rather ship something imperfect and learn from it than wait until I feel "ready."
  
 Outside of coursework, I read technical blogs and dig through open-source repos that strangers have built, mostly out of curiosity about how real production systems are put together. I'm an optimist by default and a fast learner — though I'll admit procrastination is a recurring opponent, one I've gotten better at managing by scheduling my work instead of trusting future-me to handle it.
  
 <img src="https://capsule-render.vercel.app/api?type=rect&color=6C63FF&height=3&section=header" width="100%" />
-### 🧭 Right now
+<h3>🧭 Right now</h3>
  
-| | |
-|---|---|
-| 💼 | **AI Software Intern** @ AiGENThix (Remote) — building a computer vision-based eye-detection system for real-time disease detection |
-| 🎓 | Executive Member, **Code Catalyst Club** @ Sri Ramakrishna Engineering College |
-| 🌱 | Deep-diving into **RAG pipelines, vector databases, and LangChain**-based agentic workflows |
-| 🏗️ | Building AI-powered products across health, agriculture, and dev-tooling spaces |
-| 📚 | Off-duty: reading technical blogs, exploring open-source projects, occasionally overcommitting to a new hackathon |
+<table>
+<tr><td>💼</td><td><b>AI Software Intern</b> @ AiGENThix (Remote) — building a computer vision-based eye-detection system for real-time disease detection</td></tr>
+<tr><td>🎓</td><td>Executive Member, <b>Code Catalyst Club</b> @ Sri Ramakrishna Engineering College</td></tr>
+<tr><td>🌱</td><td>Deep-diving into <b>RAG pipelines, vector databases, and LangChain</b>-based agentic workflows</td></tr>
+<tr><td>🏗️</td><td>Building AI-powered products across health, agriculture, and dev-tooling spaces</td></tr>
+<tr><td>📚</td><td>Off-duty: reading technical blogs, exploring open-source projects, occasionally overcommitting to a new hackathon</td></tr>
+</table>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=6C63FF&height=3&section=header" width="100%" />
+<h3>🚀 What I've built</h3>
+ 
+<ul>
+<li><b>Code Arena</b> — an AI-powered coding contest platform that generates dynamic questions via the Gemini API, with real-time leaderboards</li>
+<li><b>HackMatch</b> — a Tinder-style app that helps hackathon developers find teammates across time zones</li>
+<li><b>Healvent</b> — a health engagement platform with a context-aware AI companion, built in 36 hours for a global Israel–India hackathon</li>
+<li><b>Agri Assist</b> — a precision agriculture system combining YOLO-based intrusion detection with weather-driven irrigation recommendations</li>
+</ul>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=6C63FF&height=3&section=header" width="100%" />
  
 <img src="https://capsule-render.vercel.app/api?type=rect&color=6C63FF&height=3&section=header" width="100%" />
 <h3 align="left">Connect with me:</h3>
