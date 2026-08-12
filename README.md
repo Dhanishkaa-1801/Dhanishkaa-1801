@@ -1,20 +1,15 @@
 # Hi 👋, I'm Dhanishkaa D
-
-### Creative Designer and Active Learner 
-
-- 🔭 I'm currently working on **trending, feasible projects to understand and learn on the go!**
-
-- 🌱 I'm currently learning **about ML and Python in it**
-
-- 👯 I'm looking to collaborate on **Hackthons, Open source projects!**
-
-- 💬 Ask me about **designing :p**
-
-- 📫 How to reach me **Gmail : dhanishkaabiz@gmail.com**
-
-- ⚡ Fun fact **i'm a fun person and talks confidently but when it comes to work, you cant find someone so dedicated as me :p**
-
-- 👨‍💻 All of my projects are available at (working on it!)
+ 
+### AI/ML Enthusiast | Software Developer | Building with Generative & Agentic AI
+ 
+I'm a Computer Science Engineering student with a strong focus on Generative AI, LLMs, and agentic AI systems. I like turning that interest into real, working products — usually under hackathon time pressure.
+ 
+- 🔭 Currently interning as an **AI Software Intern @ AiGENThix**, building a computer vision-based eye-detection system for real-time disease detection
+- 🌱 Actively exploring RAG pipelines, vector databases, and LangChain-based agentic workflows
+- 🏆 Built and led teams across multiple hackathons — from health-tech to precision agriculture
+- 🤝 Open to collaborating on AI-powered and open-source projects
+- 📫 Reach me at: dhanishkaabiz@gmail.com
+---
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
