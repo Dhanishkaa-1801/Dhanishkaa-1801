@@ -1,13 +1,15 @@
 # Hi 👋, I'm Dhanishkaa D
  
-### AI/ML Enthusiast | Software Developer | Building with Generative & Agentic AI
+### AI/ML Enthusiast | Software Developer | Pre Final Year Student in CSE
  
-I'm a Computer Science Engineering student with a strong focus on Generative AI, LLMs, and agentic AI systems. I like turning that interest into real, working products — usually under hackathon time pressure.
+I'm a Computer Science Engineering student with a strong interest in Generative AI, LLMs, and agentic AI systems. I like understanding how things work well enough to actually build with them, rather than just reading about them.
  
-- 🔭 Currently interning as an **AI Software Intern @ AiGENThix**, building a computer vision-based eye-detection system for real-time disease detection
-- 🌱 Actively exploring RAG pipelines, vector databases, and LangChain-based agentic workflows
-- 🏆 Built and led teams across multiple hackathons — from health-tech to precision agriculture
-- 🤝 Open to collaborating on AI-powered and open-source projects
+- 🔭 Currently interning as an **AI Software Intern @ AiGENThix**
+- 🌱 Learning more about RAG pipelines, vector databases, and LangChain-based agentic workflows
+- 🏆 Active in the hackathon community — I enjoy the pressure of building something real in a short window of time
+- 🎓 Executive Member of the Code Catalyst Club at my college
+- 📚 In my free time, I read technical blogs and dig through open-source projects other developers have built — it's my way of staying close to what's actually happening in the field
+- ⚡ Fast learner, generally optimistic, and I work best when I've scheduled my day rather than winging it
 - 📫 Reach me at: dhanishkaabiz@gmail.com
 ---
 
