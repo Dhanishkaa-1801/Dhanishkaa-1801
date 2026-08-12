@@ -4,7 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com/?lines=AI%2FML+Enthusiast;Building+with+Generative+%26+Agentic+AI;Third-Year+CSE+Student;Always+Learning+Something+New&font=Fira%20Code&center=true&width=440&height=45&color=6C63FF&vCenter=true&size=22" alt="Typing SVG" />
 </p>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Dhanishkaa-1801&style=flat&color=6C63FF" alt="profile views" />
   <img src="https://img.shields.io/badge/status-open%20to%20collab-6C63FF?style=flat" alt="status" />
 </p>
 ---
