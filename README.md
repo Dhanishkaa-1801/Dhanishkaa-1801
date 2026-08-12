@@ -1,18 +1,38 @@
-# Hi 👋, I'm Dhanishkaa D
+<h1 align="center">Hi there, I'm Dhanishkaa D 👋</h1>
  
-### AI/ML Enthusiast | Software Developer | Pre Final Year Student in CSE
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?lines=AI%2FML+Enthusiast;Building+with+Generative+%26+Agentic+AI;Third-Year+CSE+Student;Always+Learning+Something+New&font=Fira%20Code&center=true&width=440&height=45&color=6C63FF&vCenter=true&size=22" alt="Typing SVG" />
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Dhanishkaa-1801&style=flat&color=6C63FF" alt="profile views" />
+  <img src="https://img.shields.io/badge/status-open%20to%20collab-6C63FF?style=flat" alt="status" />
+</p>
+---
+ 
+### 🚀 About Me
  
 I'm a Computer Science Engineering student with a strong interest in Generative AI, LLMs, and agentic AI systems. I like understanding how things work well enough to actually build with them, rather than just reading about them.
+ 
+```txt
+const dhanishkaa = {
+    role: "AI Software Intern @ AiGENThix",
+    focus: ["Generative AI", "Agentic AI", "LLMs"],
+    currentlyLearning: ["RAG pipelines", "Vector DBs", "LangChain"],
+    hackathons: "probably building something at 2am",
+    clubs: "Executive Member, Code Catalyst Club",
+    offDuty: ["reading tech blogs", "exploring open-source repos"],
+    traits: { learner: "fast", outlook: "optimistic", quirk: "recovering procrastinator" }
+};
+```
  
 - 🔭 Currently interning as an **AI Software Intern @ AiGENThix**
 - 🌱 Learning more about RAG pipelines, vector databases, and LangChain-based agentic workflows
 - 🏆 Active in the hackathon community — I enjoy the pressure of building something real in a short window of time
 - 🎓 Executive Member of the Code Catalyst Club at my college
-- 📚 In my free time, I read technical blogs and dig through open-source projects other developers have built — it's my way of staying close to what's actually happening in the field
+- 📚 In my free time, I read technical blogs and dig through open-source projects other developers have built
 - ⚡ Fast learner, generally optimistic, and I work best when I've scheduled my day rather than winging it
 - 📫 Reach me at: dhanishkaabiz@gmail.com
 ---
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/Dhanishkaa-1801" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Dhanishkaa-1801" height="30" width="40" /></a>
